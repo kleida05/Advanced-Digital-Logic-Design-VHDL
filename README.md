@@ -1,0 +1,1 @@
+Projects developed in VHDL using Xilinx ISE, covering combinational and sequential digital circuit design, hierarchical modeling, simulation and verification, finite state machines (FSMs), and memory-based circuits.
